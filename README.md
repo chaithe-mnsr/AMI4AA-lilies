@@ -344,3 +344,35 @@ requestAnimationFrame(frameLoop);
 </script>
 </body>
 </html>
+
+<div style="
+position:fixed;
+bottom:8%;
+left:0;
+width:100%;
+text-align:center;
+z-index:10;
+color:white;
+direction:rtl;
+font-family:Arial,Tahoma,sans-serif;
+pointer-events:none;
+">
+
+<h1 style="
+color:#ff5b91;
+font-size:clamp(25px,4vw,48px);
+text-shadow:0 0 15px #ff2875, 0 0 30px #ff2875;
+margin-bottom:12px;
+">
+إلى أميرة 🌸
+</h1>
+
+<p style="
+font-size:clamp(18px,2.5vw,30px);
+color:white;
+text-shadow:0 0 12px #ff5b91;
+">
+أنتِ اسمٌ على مُسمّى ❤️
+</p>
+
+</div>
